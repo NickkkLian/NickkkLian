@@ -1,39 +1,33 @@
-# Hi, I'm Nick (Zixi Lian)
+# Zixi (Nick) Lian
 
-I build data pipelines, automation and small web apps end to end. Start with [**Query Mirror**](https://nickkklian.github.io/SQL-Viz-for-Edu/?db=movies&tables=film%2Cdirector&q=eyJjIjpbImZpX3RpdGxlIiwiZmlfeWVhciIsImZpX3JhdGluZyIsImRpX25hbWUiLCJjbF9jb250cmliIl0sImYiOltbImZpX3JhdGluZyIsImlzIGF0IGxlYXN0IiwiOCJdXSwicyI6WyJmaV9yYXRpbmciLCJERVNDIl19) (every click becomes the SQL behind it),
-[**Scholar Outflow Lab**](https://nickkklian.github.io/Scholar-Outflow-Lab/) (where researchers from 13 countries ended up) or
-[**Bill Bench**](https://nickkklian.github.io/bill-categoriser/?demo=1) (clean, categorise and reconcile a year of bills in the browser).
+UBC commerce graduate in Vancouver who builds tools that turn messy office records into checked lists and reports.
 
-**Portfolio:** [Nick-Lian-Portfolio.pdf](./Nick-Lian-Portfolio.pdf) · **Email:** [nicklian0315@gmail.com](mailto:nicklian0315@gmail.com)
+**[Portfolio (PDF, 5 pages)](./Nick-Lian-Portfolio.pdf)** · [nicklian0315@gmail.com](mailto:nicklian0315@gmail.com)
 
-## Projects
+## Selected work
 
-| | What it is | Built with |
+| | What it does | Result you can check |
 |---|---|---|
-| [**Query Mirror**](https://github.com/NickkkLian/SQL-Viz-for-Edu) · [demo](https://nickkklian.github.io/SQL-Viz-for-Edu/?db=movies&tables=film%2Cdirector&q=eyJjIjpbImZpX3RpdGxlIiwiZmlfeWVhciIsImZpX3JhdGluZyIsImRpX25hbWUiLCJjbF9jb250cmliIl0sImYiOltbImZpX3JhdGluZyIsImlzIGF0IGxlYXN0IiwiOCJdXSwicyI6WyJmaV9yYXRpbmciLCJERVNDIl19) | Every click becomes the SQL behind it — practice is graded on results, not wording. | Vanilla JS, sql.js (SQLite in WebAssembly) |
-| [**Scholar Outflow Lab**](https://github.com/NickkkLian/Scholar-Outflow-Lab) · [live](https://nickkklian.github.io/Scholar-Outflow-Lab/) | Where researchers from 13 countries ended up, and how much that depends on the country they came from. | Python stdlib, OpenAlex (CC0), a static page, launchd |
-| [**Bill Bench**](https://github.com/NickkkLian/bill-categoriser) · [demo](https://nickkklian.github.io/bill-categoriser/?demo=1) | Clean, categorise and reconcile a year of bills in the browser — every row stays traceable. | Python stdlib for the CLI, a static browser workbench, no account or key |
-| [**CallDelta**](https://github.com/NickkkLian/Earnings-Call-Sentiment-Analyser) · [dashboard](https://nickkklian.github.io/Earnings-Call-Sentiment-Analyser/) | How rosy management sounds vs. how sceptical analysts are, scored for each earnings call. | Python, LLM-scored transcripts, residual-return target |
-| [**ApplyLedger**](https://github.com/NickkkLian/Job-Tracker) · [demo](https://nickkklian.github.io/Job-Tracker/?demo=1&tab=tracker) | A job-application tracker for people applying in several countries at once. | React 18 compiled ahead of time with esbuild, GitHub Contents API as the backend |
-| [**Clipbind**](https://github.com/NickkkLian/content-organizer) · [demo](https://nickkklian.github.io/content-organizer/?demo=1) | What you saved on Xiaohongshu and Bilibili, bound into one piece you can read. | Vanilla JS, IndexedDB, private-repo sync with tombstone merge, Claude structured outputs |
-| [**Letterkeep**](https://github.com/NickkkLian/Prof-Reference-System) · [tour](https://nickkklian.github.io/Prof-Reference-System/) | Students check whether they qualify for a reference letter before they ask — the records stay in the professor's own files. | Flask, SQLite |
-| [**Headersort**](https://github.com/NickkkLian/Mail-Sorter) · [demo](https://nickkklian.github.io/Mail-Sorter/?demo=1) | Sort mail worth keeping, review outdated mail before cleanup, archive with undo. | GitHub Actions cron, IMAP + app password, Claude Sonnet 5.5 by default, JSON files in a private repo as the database |
-| [**Build Check-in**](https://github.com/NickkkLian/build-check-in) · [guide](https://nickkklian.github.io/build-check-in/) | Turn a coding project's history into questions, a cited instructor key and note drafts. | A Claude skill, Python standard library |
+| **[Reference-letter request system](https://nickkklian.github.io/Prof-Reference-System/)**<br>Letterkeep · [code](https://github.com/NickkkLian/Prof-Reference-System) | Checks each student's request against the class roster, the grade and the attendance. | Delivered to a UBC professor in June 2026. The sample here uses fictional students. |
+| **[Bill checker](https://nickkklian.github.io/bill-categoriser/?demo=1)**<br>Bill Bench · [code](https://github.com/NickkkLian/bill-categoriser) | Turns messy Excel and CSV bill exports into one workbook, sets exact duplicates apart and puts unclear rows aside for a person. | Invented sample: 125 rows in, 114 kept, 3 exact duplicates, 8 set aside. Every amount shows its source row. |
+| **[Contact list cleaner](https://github.com/NickkkLian/nk-clean-list)**<br>Clean List | Merges contact exports only when the name and an email or phone match, and lists the doubtful pairs. | Invented sample: 320 rows in, 251 contacts, 58 merged, 9 empty, 2 not a contact, 22 pairs to check. |
+| **[Where researchers stay](https://nickkklian.github.io/Scholar-Outflow-Lab/)**<br>Scholar Outflow Lab · [code](https://github.com/NickkkLian/Scholar-Outflow-Lab) | A site in English and Chinese: who stayed abroad, who returned, who moved on. Ask it a question and it answers from the data. | 1.43 million public author records from 13 countries. Each rate shows its sample size and range. |
+| **[SQL practice](https://nickkklian.github.io/SQL-Viz-for-Edu/?db=hospital&exercise=names)**<br>Query Mirror · [code](https://github.com/NickkkLian/SQL-Viz-for-Edu) | Shows the SQL behind each click, then marks your own query by the rows it returns. | 32 exercises in the browser, no account. |
 
 ## Team projects
 
-| | What it is | Built with |
+| | What it does | Result |
 |---|---|---|
-| [**Loopool**](https://github.com/NickkkLian/loopool) · [demo](https://nickkklian.github.io/loopool/) | A fair queue and an AI referee for pool tables, run by one n8n workflow. **Overall Second Place** at the UBC eProjects × n8n LOOP Hackathon 2026 (team of four). | n8n, Claude Haiku 5.5 vision (chosen by testing 6 models on 184 labelled shots), JavaScript |
-| [**Vacancy Signal**](https://github.com/NickkkLian/Ghost-Job-Detection-And-Trading-Signal) · [results](https://nickkklian.github.io/Ghost-Job-Detection-And-Trading-Signal/) | Ghost job postings as an equity signal: a score for 2,919 US public firms from 310,821 postings. (UBC Sauder COMM 486I, team of three) | Python, scikit-learn, XGBoost |
+| **[Queue and camera referee for pool halls](https://nickkklian.github.io/loopool/)**<br>Loopool · [code](https://github.com/NickkkLian/loopool) | Players join the queue by phone. A vision model describes each shot, and fixed rules decide the score and the fouls. | Overall Second Place, UBC eProjects × n8n LOOP Hackathon, November 2026. Team of four. |
+| **[Job postings that are never filled](https://nickkklian.github.io/Ghost-Job-Detection-And-Trading-Signal/)**<br>Vacancy Signal · [code](https://github.com/NickkkLian/Ghost-Job-Detection-And-Trading-Signal) | Scores 2,919 US public companies from 310,821 postings and tests the score as a stock signal. | The long/short strategy lost 22.1% (2019 to 2026), and the report says so. Course research at UBC Sauder, team of three. |
 
-**Agent skills:** [nickkk-skills](https://github.com/NickkkLian/nickkk-skills) — 8 skills for Claude Code and OpenAI Codex that turn a spreadsheet, a formula or one sentence into a page you can open, plus a check for an agent's work and a guard for a repository.
+## Background
 
-## How I work
-
-- Python, JavaScript (including React) and SQL; Flask, SQLite, GitHub Actions and n8n.
-- LLMs from several providers (Claude, OpenAI, Gemini, local models through Ollama): structured
-  outputs, vision and agent workflows, and choosing a model by testing several on labelled examples.
+- Bachelor of Commerce with Honours, UBC Sauder School of Business, May 2026: Finance and Business Analytics. Passed Level I of the CFA Program, 2026.
+- Investment Banking Intern, China Guangfa Bank, Nanjing Branch, June to July 2025: company data in Excel, figures checked against source documents, companies compared by financial ratios.
+- Excel (Power Query, PivotTables, Data Validation), SQL, Python. I direct coding agents (Claude Code and Codex) and test what they build.
 - Mandarin and Cantonese (native), English (fluent).
 
-Based in Canada, working with North American hours.
+## Also here
+
+[Headersort](https://nickkklian.github.io/Mail-Sorter/?demo=1) sorts Gmail and proposes what to archive · [CallDelta](https://nickkklian.github.io/Earnings-Call-Sentiment-Analyser/) scores managers and analysts separately in 12 earnings calls · [ApplyLedger](https://nickkklian.github.io/Job-Tracker/?demo=1&tab=tracker) tracks job applications and interview practice · [Clipbind](https://nickkklian.github.io/content-organizer/?demo=1) turns saved posts into a guide with sources · [nickkk-skills](https://github.com/NickkkLian/nickkk-skills): 8 skills for Claude Code and Codex
