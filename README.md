@@ -26,8 +26,9 @@ UBC commerce graduate in Vancouver who builds tools that turn messy office recor
 - Bachelor of Commerce with Honours, UBC Sauder School of Business, May 2026: Finance and Business Analytics. Passed Level I of the CFA Program, 2026.
 - Investment Banking Intern, China Guangfa Bank, Nanjing Branch, June to July 2025: company data in Excel, figures checked against source documents, companies compared by financial ratios.
 - Excel (Power Query, PivotTables, Data Validation), SQL, Python. I direct coding agents (Claude Code and Codex) and test what they build.
-- Mandarin and Cantonese (native), English (fluent).
 
 ## Also here
 
 [Headersort](https://nickkklian.github.io/Mail-Sorter/?demo=1) sorts Gmail and proposes what to archive · [CallDelta](https://nickkklian.github.io/Earnings-Call-Sentiment-Analyser/) scores managers and analysts separately in 12 earnings calls · [ApplyLedger](https://nickkklian.github.io/Job-Tracker/?demo=1&tab=tracker) tracks job applications and interview practice · [Clipbind](https://nickkklian.github.io/content-organizer/?demo=1) turns saved posts into a guide with sources · [nickkk-skills](https://github.com/NickkkLian/nickkk-skills): 8 skills for Claude Code and Codex
+
+English (fluent), Mandarin and Cantonese (native).
