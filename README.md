@@ -4,7 +4,7 @@ I build data pipelines, automation and small web apps end to end. Start with [**
 [**Scholar Outflow Lab**](https://nickkklian.github.io/Scholar-Outflow-Lab/) (where researchers from 13 countries ended up) or
 [**Bill Bench**](https://nickkklian.github.io/bill-categoriser/?demo=1) (clean, categorise and reconcile a year of bills in the browser).
 
-**Portfolio:** [Nick-Lian-Portfolio.pdf](./Nick-Lian-Portfolio.pdf) · **Email:** [nicklian0315@gmail.com](mailto:nicklian0315@gmail.com) · **Website:** [nickkk.com](https://nickkk.com)
+**Portfolio:** [Nick-Lian-Portfolio.pdf](./Nick-Lian-Portfolio.pdf) · **Email:** [nicklian0315@gmail.com](mailto:nicklian0315@gmail.com)
 
 ## Projects
 
@@ -16,7 +16,7 @@ I build data pipelines, automation and small web apps end to end. Start with [**
 | [**CallDelta**](https://github.com/NickkkLian/Earnings-Call-Sentiment-Analyser) · [dashboard](https://nickkklian.github.io/Earnings-Call-Sentiment-Analyser/) | How rosy management sounds vs. how sceptical analysts are, scored for each earnings call. | Python, LLM-scored transcripts, residual-return target |
 | [**ApplyLedger**](https://github.com/NickkkLian/Job-Tracker) · [demo](https://nickkklian.github.io/Job-Tracker/?demo=1&tab=tracker) | A job-application tracker for people applying in several countries at once. | React 18 compiled ahead of time with esbuild, GitHub Contents API as the backend |
 | [**Clipbind**](https://github.com/NickkkLian/content-organizer) · [demo](https://nickkklian.github.io/content-organizer/?demo=1) | What you saved on Xiaohongshu and Bilibili, bound into one piece you can read. | Vanilla JS, IndexedDB, private-repo sync with tombstone merge, Claude structured outputs |
-| [**Letterkeep**](https://github.com/NickkkLian/Prof-Reference-System) · [tour](https://nickkklian.github.io/Prof-Reference-System/) | Students check whether they qualify for a reference letter before they ask — the roster, the grades and the files never leave the professor's own machine. | Flask, SQLite |
+| [**Letterkeep**](https://github.com/NickkkLian/Prof-Reference-System) · [tour](https://nickkklian.github.io/Prof-Reference-System/) | Students check whether they qualify for a reference letter before they ask — the records stay in the professor's own files. | Flask, SQLite |
 | [**Headersort**](https://github.com/NickkkLian/Mail-Sorter) · [demo](https://nickkklian.github.io/Mail-Sorter/?demo=1) | Sort mail worth keeping, review outdated mail before cleanup, archive with undo. | GitHub Actions cron, IMAP + app password, Claude Sonnet 5.5 by default, JSON files in a private repo as the database |
 | [**Build Check-in**](https://github.com/NickkkLian/build-check-in) · [guide](https://nickkklian.github.io/build-check-in/) | Turn a coding project's history into questions, a cited instructor key and note drafts. | A Claude skill, Python standard library |
 
