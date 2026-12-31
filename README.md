@@ -2,7 +2,7 @@
 
 UBC commerce graduate in Vancouver who builds tools that turn messy office records into checked lists and reports.
 
-**[Portfolio (PDF, 5 pages)](./Nick-Lian-Portfolio.pdf)** · [nicklian0315@gmail.com](mailto:nicklian0315@gmail.com)
+**[Portfolio (PDF, 6 pages)](./Nick-Lian-Portfolio.pdf)** · [nicklian0315@gmail.com](mailto:nicklian0315@gmail.com)
 
 ## Selected work
 
